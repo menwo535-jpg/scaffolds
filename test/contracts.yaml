@@ -49,3 +49,6 @@ spec:
   - file: ../../setup/catalogs/devbox/devbox.yaml
     externalDir: ../../catalogs/devbox/devbox
     context: ../contexts/devbox-azure-pools.yaml
+  - file: ../../setup/catalogs/devops/statsd-exporter.yaml
+    context: ../contexts/statsd-exporter.yaml
+    externalDir: ../../catalogs/devops/statsd-exporter
